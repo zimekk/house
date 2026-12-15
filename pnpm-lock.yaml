@@ -314,7 +314,7 @@ importers:
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-config-next:
         specifier: canary
-        version: 16.6.0-canary.16(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
+        version: 16.6.0-canary.18(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2)
       postcss:
         specifier: ^8.5.8
         version: 8.5.35
@@ -490,7 +490,7 @@ importers:
     devDependencies:
       '@crxjs/vite-plugin':
         specifier: ^3.0.0
-        version: 3.0.0(supports-color@8.1.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
+        version: 3.0.0(supports-color@8.1.1)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
       '@types/chrome':
         specifier: ^0.3.0
         version: 0.3.10
@@ -502,10 +502,10 @@ importers:
         version: 19.3.0(@types/react@19.3.3)
       '@vitejs/plugin-react':
         specifier: ^6.0.0
-        version: 6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
+        version: 6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
       vite:
         specifier: ~8.4.0
-        version: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
+        version: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
 
   packages/floors:
     dependencies:
@@ -674,7 +674,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.0.0
-        version: 5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
+        version: 5.1.2(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
 
   packages/led:
     dependencies:
@@ -794,7 +794,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.0.0
-        version: 5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
+        version: 5.1.2(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
 
   packages/paint:
     dependencies:
@@ -1844,8 +1844,8 @@ packages:
   '@next/env@16.5.1':
     resolution: {integrity: sha512-D1m3eyvnEKz7i2HtYrcghprEvR5WGLI1AfVaWRmJzdWy2glqibp9r03UGhdqyR5XVKmLVvn7eABIvDDe622CgA==}
 
-  '@next/eslint-plugin-next@16.6.0-canary.16':
-    resolution: {integrity: sha512-HVma7Ak1Date/3ZPUipt2Svty9sUtKGxE4F7L1bVkWpDllW2YAB9gw/RtRpBsvpzUwURckG5+LCf0jsZNgtMfg==}
+  '@next/eslint-plugin-next@16.6.0-canary.18':
+    resolution: {integrity: sha512-Jl9Q8HcuW5CK5fctpMqwFtkhzH0L+pdZT1UQW5oRVqyR39hs/XBkhP3M29cOgUmy7Aga2Ha03g6oEKOpH+/e5A==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -3374,8 +3374,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-next@16.6.0-canary.16:
-    resolution: {integrity: sha512-aFwg+WaCVOqnzwgpMfsaPBQeB4QZqtZX2eki1pxpsNljnHvDv+b9CBkDnJ4Kzj+Rnt2X8ZMfw+2gGNz9zC34OA==}
+  eslint-config-next@16.6.0-canary.18:
+    resolution: {integrity: sha512-u3MC7oPPnGoZ2LVOOiFpu0NOPzsgpWvLdSUm8OU9ERyd4/HQioJrXkh0wbpPTO2F+Hw1IQ82UQmCxAOffFhTyA==}
     peerDependencies:
       eslint: '>=9.0.0'
       typescript: '>=4.8.4 <6.1.0'
@@ -4981,8 +4981,8 @@ packages:
     resolution: {integrity: sha512-6Z7Ma2aVEWisaL6TvBCy7P8rm2LQoPv6dJ7ecIaIixHcwfbJ0x7mWdbcwlIM5IGQxPZSFYeqRCqlOOeKoJYMkw==}
     engines: {node: '>= 4'}
 
-  vite@8.4.2:
-    resolution: {integrity: sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==}
+  vite@8.4.3:
+    resolution: {integrity: sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -5446,7 +5446,7 @@ snapshots:
 
   '@conventional-changelog/template@1.4.0': {}
 
-  '@crxjs/vite-plugin@3.0.0(supports-color@8.1.1)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
+  '@crxjs/vite-plugin@3.0.0(supports-color@8.1.1)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
     dependencies:
       '@webcomponents/custom-elements': 1.6.0
       acorn-walk: 8.3.5
@@ -5462,7 +5462,7 @@ snapshots:
       rollup: 2.80.0
       rxjs: 7.5.7
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
     transitivePeerDependencies:
       - supports-color
 
@@ -5869,7 +5869,7 @@ snapshots:
 
   '@next/env@16.5.1': {}
 
-  '@next/eslint-plugin-next@16.6.0-canary.16(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
+  '@next/eslint-plugin-next@16.6.0-canary.18(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       fast-glob: 3.3.1
@@ -6681,19 +6681,19 @@ snapshots:
       react-dom: 19.3.1(react@19.3.1)
       sugar-high: 0.4.7
 
-  '@vitejs/plugin-react@6.3.1(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
+  '@vitejs/plugin-react@6.3.1(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
 
-  '@vitest/mocker@5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
+  '@vitest/mocker@5.1.2(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
 
   '@vitest/spy@5.1.2': {}
 
@@ -7344,9 +7344,9 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-next@16.6.0-canary.16(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2):
+  eslint-config-next@16.6.0-canary.18(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.0.2):
     dependencies:
-      '@next/eslint-plugin-next': 16.6.0-canary.16(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+      '@next/eslint-plugin-next': 16.6.0-canary.18(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -9107,7 +9107,7 @@ snapshots:
 
   utility-types@3.11.0: {}
 
-  vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1):
+  vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -9123,10 +9123,10 @@ snapshots:
       terser: 5.49.0
       yaml: 2.9.1
 
-  vitest@5.1.2(@types/node@26.6.12)(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)):
+  vitest@5.1.2(@types/node@26.6.12)(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
+      '@vitest/mocker': 5.1.2(vite@8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -9137,7 +9137,7 @@ snapshots:
       tinybench: 6.2.3
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.4.2(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
+      vite: 8.4.3(@types/node@26.6.12)(jiti@2.7.0)(sass@1.109.0)(terser@5.49.0)(yaml@2.9.1)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12
