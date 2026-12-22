@@ -314,7 +314,7 @@ importers:
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-config-next:
         specifier: canary
-        version: 16.6.0-canary.26(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
+        version: 16.6.0-canary.28(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
       postcss:
         specifier: ^8.5.8
         version: 8.5.35
@@ -437,10 +437,10 @@ importers:
         version: 4.9.2(react@19.3.1)
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       nanoid:
         specifier: ^6.0.0
         version: 6.0.2
@@ -460,8 +460,8 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -470,8 +470,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -631,10 +631,10 @@ importers:
         version: 4.9.2(react@19.3.1)
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       nanoid:
         specifier: ^6.0.0
         version: 6.0.2
@@ -654,8 +654,8 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -664,8 +664,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -751,10 +751,10 @@ importers:
         version: 4.9.2(react@19.3.1)
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       nanoid:
         specifier: ^6.0.0
         version: 6.0.2
@@ -774,8 +774,8 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -784,8 +784,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -966,13 +966,13 @@ importers:
         version: link:../model
       '@react-three/csg':
         specifier: ^4.0.0
-        version: 4.0.0(three@0.185.1)
+        version: 4.0.0(three@0.188.0)
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
         version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
@@ -986,11 +986,11 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       three-stdlib:
         specifier: ^2.36.1
-        version: 2.36.1(three@0.185.1)
+        version: 2.36.1(three@0.188.0)
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -999,8 +999,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -1015,13 +1015,13 @@ importers:
         version: link:../model
       '@react-three/csg':
         specifier: ^4.0.0
-        version: 4.0.0(three@0.185.1)
+        version: 4.0.0(three@0.188.0)
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
         version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
@@ -1035,11 +1035,11 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       three-stdlib:
         specifier: ^2.36.1
-        version: 2.36.1(three@0.185.1)
+        version: 2.36.1(three@0.188.0)
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -1048,8 +1048,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -1206,10 +1206,10 @@ importers:
     dependencies:
       '@react-three/drei':
         specifier: ^10.7.6
-        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@react-three/fiber':
         specifier: ^9.2.0
-        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+        version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
         version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
@@ -1223,8 +1223,8 @@ importers:
         specifier: ^6.3.9
         version: 6.7.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       three:
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
     devDependencies:
       '@types/react':
         specifier: ^19.2.14
@@ -1233,8 +1233,8 @@ importers:
         specifier: ^5.1.26
         version: 5.1.36
       '@types/three':
-        specifier: ^0.185.0
-        version: 0.185.1
+        specifier: ^0.188.0
+        version: 0.188.0
       eslint:
         specifier: ^10.0.0
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
@@ -1415,8 +1415,8 @@ packages:
     peerDependencies:
       vite: ^3.0.0 || ^4.0.0 || ^5.0.0 || ^6.0.0 || ^7.0.0 || ^8.0.0
 
-  '@dimforge/rapier3d-compat@0.12.0':
-    resolution: {integrity: sha512-uekIGetywIgopfD97oDL5PfeezkFpNhwlzlaEYNOA0N6ghdsOvh/HYjSMek5Q2O1PYvRSDFcqFVJl4r4ZBwOow==}
+  '@dimforge/rapier3d-compat@0.21.0':
+    resolution: {integrity: sha512-tCl1HPGwOhn5aCQbgqWbOH+Nx/5fnr3IPAnzQuR7zIhC/raqi2yxC6LhvZqjdI2El5hQgY5RDAwDrAjAi2FdPA==}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -1844,8 +1844,8 @@ packages:
   '@next/env@16.5.3':
     resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
 
-  '@next/eslint-plugin-next@16.6.0-canary.26':
-    resolution: {integrity: sha512-1tU1O0Jnqon6DOQVI7uQMBVo7uKyBe0ZeUOQiWYsjgkGguYbIeLg8jVYedAfNFmhvIsspJPTZJ6ryUTlXeHnUA==}
+  '@next/eslint-plugin-next@16.6.0-canary.28':
+    resolution: {integrity: sha512-/1N2pt9rTT+DnrLRedZeAjegJcKDlqm++2T19GnoT6VCwH5fYxvm11SD1xoVpeAA5U9N1GBO+0YckVge05Jtyw==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -2500,8 +2500,8 @@ packages:
   '@types/stylis@4.2.7':
     resolution: {integrity: sha512-VgDNokpBoKF+wrdvhAAfS55OMQpL6QRglwTwNC3kIgBrzZxA4WsFj+2eLfEA/uMUDzBcEhYmjSbwQakn/i3ajA==}
 
-  '@types/three@0.185.1':
-    resolution: {integrity: sha512-db1xTb+EgYF2didW+eudSvVPtn75zo+fGsY8ShQrJY/B5ZBmC2Fiaykv3aImHAlCNEGuMPkPGXBJGLwzu5mC7A==}
+  '@types/three@0.188.0':
+    resolution: {integrity: sha512-3X6QHg/isN1e9lCVKr2nrKGTSYQ20j2qRn1YMDOJi1RK2fIpGarD6X6T5+s+o4Tr7Dl6Y4GG6fLKzS70UQTJzw==}
 
   '@types/webxr@0.5.24':
     resolution: {integrity: sha512-h8fgEd/DpoS9CBrjEQXR+dIDraopAEfu4wYVNY2tEPwk60stPWhvZMf4Foo5FakuQ7HFZoa8WceaWFervK2Ovg==}
@@ -3380,8 +3380,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-next@16.6.0-canary.26:
-    resolution: {integrity: sha512-13uLQ6g1Lt1umxWrzgmNyu+N7AFicy/566ihVgsLtrx66eHoSVybXs2Rj4cMB6EcCwhCoHpgOUbrUZNSRxCfWA==}
+  eslint-config-next@16.6.0-canary.28:
+    resolution: {integrity: sha512-DmCaY9oRmVJl6Y9uRwudZefx7uEUtbdOEwpNmSkUedYBKtR4eT1qRcDpKJK4LKokjnxrqyjdMWNscgPZXbkTCg==}
     peerDependencies:
       eslint: '>=9.0.0'
       typescript: '>=4.8.4 <6.1.0'
@@ -4842,8 +4842,8 @@ packages:
     peerDependencies:
       three: '>=0.128.0'
 
-  three@0.185.1:
-    resolution: {integrity: sha512-5aojFCXKwnjBRZvUnt3WFfEcvUJgkN5LlijRFN95hMy8WVkG4I0QNcJE+OuWvuJ0bOdStrbfXn0pkd6/QyiAlg==}
+  three@0.188.0:
+    resolution: {integrity: sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==}
 
   tinybench@6.2.3:
     resolution: {integrity: sha512-Al01C2JIBnO2CXCAPbpAl6sUiOZHeThGtHYNTa51JRw9PyWOCdr+9Ong05R4qg/Sk3+H645E8ov1h2c58ityNw==}
@@ -5468,7 +5468,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@dimforge/rapier3d-compat@0.12.0': {}
+  '@dimforge/rapier3d-compat@0.21.0': {}
 
   '@emnapi/core@1.10.0':
     dependencies:
@@ -5770,10 +5770,10 @@ snapshots:
 
   '@mediapipe/tasks-vision@0.10.17': {}
 
-  '@monogrid/gainmap-js@3.4.0(three@0.185.1)':
+  '@monogrid/gainmap-js@3.4.0(three@0.188.0)':
     dependencies:
       promise-worker-transferable: 1.0.4
-      three: 0.185.1
+      three: 0.188.0
 
   '@mui/core-downloads-tracker@7.3.11': {}
 
@@ -5871,7 +5871,7 @@ snapshots:
 
   '@next/env@16.5.3': {}
 
-  '@next/eslint-plugin-next@16.6.0-canary.26(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
+  '@next/eslint-plugin-next@16.6.0-canary.28(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       fast-glob: 3.3.1
@@ -6132,35 +6132,35 @@ snapshots:
       '@react-pdf/primitives': 4.4.0
       '@react-pdf/stylesheet': 6.3.4
 
-  '@react-three/csg@4.0.0(three@0.185.1)':
+  '@react-three/csg@4.0.0(three@0.188.0)':
     dependencies:
-      three-bvh-csg: 0.0.16(three-mesh-bvh@0.6.8(three@0.185.1))(three@0.185.1)
-      three-mesh-bvh: 0.6.8(three@0.185.1)
+      three-bvh-csg: 0.0.16(three-mesh-bvh@0.6.8(three@0.188.0))(three@0.188.0)
+      three-mesh-bvh: 0.6.8(three@0.188.0)
     transitivePeerDependencies:
       - three
 
-  '@react-three/drei@10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1))(@types/react@19.3.4)(@types/three@0.185.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)':
+  '@react-three/drei@10.7.9(@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0))(@types/react@19.3.4)(@types/three@0.188.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@mediapipe/tasks-vision': 0.10.17
-      '@monogrid/gainmap-js': 3.4.0(three@0.185.1)
-      '@react-three/fiber': 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
+      '@monogrid/gainmap-js': 3.4.0(three@0.188.0)
+      '@react-three/fiber': 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)
       '@use-gesture/react': 10.3.1(react@19.3.1)
-      camera-controls: 3.1.2(three@0.185.1)
+      camera-controls: 3.1.2(three@0.188.0)
       cross-env: 7.0.3
       detect-gpu: 5.0.70
       glsl-noise: 0.0.0
       hls.js: 1.7.3
-      maath: 0.10.8(@types/three@0.185.1)(three@0.185.1)
-      meshline: 3.3.1(three@0.185.1)
+      maath: 0.10.8(@types/three@0.188.0)(three@0.188.0)
+      meshline: 3.3.1(three@0.188.0)
       react: 19.3.1
-      stats-gl: 2.4.2(@types/three@0.185.1)(three@0.185.1)
+      stats-gl: 2.4.2(@types/three@0.188.0)(three@0.188.0)
       stats.js: 0.17.0
       suspend-react: 0.1.3(react@19.3.1)
-      three: 0.185.1
-      three-mesh-bvh: 0.8.3(three@0.185.1)
-      three-stdlib: 2.36.1(three@0.185.1)
-      troika-three-text: 0.52.5(three@0.185.1)
+      three: 0.188.0
+      three-mesh-bvh: 0.8.3(three@0.188.0)
+      three-stdlib: 2.36.1(three@0.188.0)
+      troika-three-text: 0.52.5(three@0.188.0)
       tunnel-rat: 0.1.2(@types/react@19.3.4)(react@19.3.1)
       use-sync-external-store: 1.7.0(react@19.3.1)
       utility-types: 3.11.0
@@ -6172,7 +6172,7 @@ snapshots:
       - '@types/three'
       - immer
 
-  '@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)':
+  '@react-three/fiber@9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.188.0)':
     dependencies:
       '@babel/runtime': 7.29.7
       '@types/webxr': 0.5.24
@@ -6183,7 +6183,7 @@ snapshots:
       react-use-measure: 2.1.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       scheduler: 0.28.0
       suspend-react: 0.1.3(react@19.3.1)
-      three: 0.185.1
+      three: 0.188.0
       use-sync-external-store: 1.7.0(react@19.3.1)
       zustand: 5.0.15(@types/react@19.3.4)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     optionalDependencies:
@@ -6433,9 +6433,9 @@ snapshots:
 
   '@types/stylis@4.2.7': {}
 
-  '@types/three@0.185.1':
+  '@types/three@0.188.0':
     dependencies:
-      '@dimforge/rapier3d-compat': 0.12.0
+      '@dimforge/rapier3d-compat': 0.21.0
       '@tweenjs/tween.js': 23.1.3
       '@types/stats.js': 0.17.4
       '@types/webxr': 0.5.24
@@ -7005,9 +7005,9 @@ snapshots:
 
   camelize@1.0.1: {}
 
-  camera-controls@3.1.2(three@0.185.1):
+  camera-controls@3.1.2(three@0.188.0):
     dependencies:
-      three: 0.185.1
+      three: 0.188.0
 
   caniuse-lite@1.0.30001829: {}
 
@@ -7349,9 +7349,9 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-next@16.6.0-canary.26(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2):
+  eslint-config-next@16.6.0-canary.28(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
-      '@next/eslint-plugin-next': 16.6.0-canary.26(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+      '@next/eslint-plugin-next': 16.6.0-canary.28(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -8107,10 +8107,10 @@ snapshots:
     dependencies:
       yallist: 3.1.1
 
-  maath@0.10.8(@types/three@0.185.1)(three@0.185.1):
+  maath@0.10.8(@types/three@0.188.0)(three@0.188.0):
     dependencies:
-      '@types/three': 0.185.1
-      three: 0.185.1
+      '@types/three': 0.188.0
+      three: 0.188.0
 
   magic-string@0.30.21:
     dependencies:
@@ -8128,9 +8128,9 @@ snapshots:
 
   merge2@1.4.1: {}
 
-  meshline@3.3.1(three@0.185.1):
+  meshline@3.3.1(three@0.188.0):
     dependencies:
-      three: 0.185.1
+      three: 0.188.0
 
   meshoptimizer@1.1.1: {}
 
@@ -8744,10 +8744,10 @@ snapshots:
 
   stable-hash@0.0.5: {}
 
-  stats-gl@2.4.2(@types/three@0.185.1)(three@0.185.1):
+  stats-gl@2.4.2(@types/three@0.188.0)(three@0.188.0):
     dependencies:
-      '@types/three': 0.185.1
-      three: 0.185.1
+      '@types/three': 0.188.0
+      three: 0.188.0
 
   stats.js@0.17.0: {}
 
@@ -8880,20 +8880,20 @@ snapshots:
       commander: 2.20.3
       source-map-support: 0.5.21
 
-  three-bvh-csg@0.0.16(three-mesh-bvh@0.6.8(three@0.185.1))(three@0.185.1):
+  three-bvh-csg@0.0.16(three-mesh-bvh@0.6.8(three@0.188.0))(three@0.188.0):
     dependencies:
-      three: 0.185.1
-      three-mesh-bvh: 0.6.8(three@0.185.1)
+      three: 0.188.0
+      three-mesh-bvh: 0.6.8(three@0.188.0)
 
-  three-mesh-bvh@0.6.8(three@0.185.1):
+  three-mesh-bvh@0.6.8(three@0.188.0):
     dependencies:
-      three: 0.185.1
+      three: 0.188.0
 
-  three-mesh-bvh@0.8.3(three@0.185.1):
+  three-mesh-bvh@0.8.3(three@0.188.0):
     dependencies:
-      three: 0.185.1
+      three: 0.188.0
 
-  three-stdlib@2.36.1(three@0.185.1):
+  three-stdlib@2.36.1(three@0.188.0):
     dependencies:
       '@types/draco3d': 1.4.10
       '@types/offscreencanvas': 2019.7.3
@@ -8901,9 +8901,9 @@ snapshots:
       draco3d: 1.5.7
       fflate: 0.6.11
       potpack: 1.0.2
-      three: 0.185.1
+      three: 0.188.0
 
-  three@0.185.1: {}
+  three@0.188.0: {}
 
   tinybench@6.2.3: {}
 
@@ -8924,17 +8924,17 @@ snapshots:
     dependencies:
       is-number: 7.0.0
 
-  troika-three-text@0.52.5(three@0.185.1):
+  troika-three-text@0.52.5(three@0.188.0):
     dependencies:
       bidi-js: 1.1.0
-      three: 0.185.1
-      troika-three-utils: 0.52.5(three@0.185.1)
+      three: 0.188.0
+      troika-three-utils: 0.52.5(three@0.188.0)
       troika-worker-utils: 0.52.0
       webgl-sdf-generator: 1.1.1
 
-  troika-three-utils@0.52.5(three@0.185.1):
+  troika-three-utils@0.52.5(three@0.188.0):
     dependencies:
-      three: 0.185.1
+      three: 0.188.0
 
   troika-worker-utils@0.52.0: {}
 
