@@ -283,10 +283,10 @@ importers:
         version: link:../../packages/web
       '@vercel/examples-ui':
         specifier: ^1.0.4
-        version: 1.0.5(next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 1.0.5(next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^19.0.0
         version: 19.3.1
@@ -314,13 +314,13 @@ importers:
         version: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-config-next:
         specifier: canary
-        version: 16.6.0-canary.27(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
+        version: 16.6.0-canary.30(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2)
       postcss:
         specifier: ^8.5.8
         version: 8.5.35
       sass:
         specifier: ^2.0.0
-        version: 2.2.0
+        version: 2.3.0
       tailwindcss:
         specifier: ^4.1.17
         version: 4.3.5
@@ -335,7 +335,7 @@ importers:
         version: link:../ui
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -369,7 +369,7 @@ importers:
         version: link:../tools
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -400,7 +400,7 @@ importers:
         version: 1.0.1
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ral-to-hex:
         specifier: ^0.0.0
         version: 0.0.0
@@ -446,7 +446,7 @@ importers:
         version: 6.0.2
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -511,7 +511,7 @@ importers:
     dependencies:
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -551,7 +551,7 @@ importers:
         version: 3.10.2
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -591,7 +591,7 @@ importers:
         version: link:../ui
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -640,7 +640,7 @@ importers:
         version: 6.0.2
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -683,7 +683,7 @@ importers:
         version: link:../ui
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -717,7 +717,7 @@ importers:
     dependencies:
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -760,7 +760,7 @@ importers:
         version: 6.0.2
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -815,7 +815,7 @@ importers:
         version: 4.2.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       perfect-freehand:
         specifier: ^1.2.2
         version: 1.2.3
@@ -852,7 +852,7 @@ importers:
     dependencies:
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       ol:
         specifier: ^10.8.0
         version: 10.11.0
@@ -883,7 +883,7 @@ importers:
     dependencies:
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -926,7 +926,7 @@ importers:
         version: 4.2.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       perfect-freehand:
         specifier: ^1.2.2
         version: 1.2.3
@@ -975,7 +975,7 @@ importers:
         version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1024,7 +1024,7 @@ importers:
         version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1064,7 +1064,7 @@ importers:
         version: link:../ui
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1098,7 +1098,7 @@ importers:
         version: link:../ui
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1132,7 +1132,7 @@ importers:
         version: 2.1.1
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1169,7 +1169,7 @@ importers:
         version: 2.1.1
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1212,7 +1212,7 @@ importers:
         version: 9.8.2(@types/react@19.3.4)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(three@0.185.1)
       next:
         specifier: ~16.1.0 || ~16.2.0 || ~16.4.0 || ~16.5.0
-        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+        version: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react:
         specifier: ^17.0.0 || ^18.0.0-0 || ^19.0.0
         version: 19.3.1
@@ -1844,8 +1844,8 @@ packages:
   '@next/env@16.5.3':
     resolution: {integrity: sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==}
 
-  '@next/eslint-plugin-next@16.6.0-canary.27':
-    resolution: {integrity: sha512-fDxCNJwgyJgxIpZW6HUUdJi5nPu5MlkQs7yXL3Bb580iAKAh4OvHvBo34d08Z3VAHeX69ftr/6ZZSKrT/uA0Og==}
+  '@next/eslint-plugin-next@16.6.0-canary.30':
+    resolution: {integrity: sha512-Q0uRVDhntUi0Vb92IfQN61Kao1tUjuiSwBiWBvD/Q2s1FhgIXp2tQHzHZpjzJ9MSw3BLKlo9ncGqKDgYdf5U7A==}
 
   '@next/safe-image-optimization-darwin-arm64@0.0.5':
     resolution: {integrity: sha512-eLmNqQUXb15/Rxdax/VJAgumutFqlSs5pcWYFYv/34UXaI9uTaguhBcPCkSlJWzrpmtLhDWR/iF86efmmcglJA==}
@@ -3380,8 +3380,8 @@ packages:
     resolution: {integrity: sha512-TtpcNJ3XAzx3Gq8sWRzJaVajRs0uVxA2YAkdb1jm2YkPz4G6egUFAyA3n5vtEIZefPk5Wa4UXbKuS5fKkJWdgA==}
     engines: {node: '>=10'}
 
-  eslint-config-next@16.6.0-canary.27:
-    resolution: {integrity: sha512-bDxgeO1r4cUC22c7jmlLMdf4RwTktiswqnG+B12ll1p8pxeMPP43GJ0KjUL51uvM0JsHgmQlO+TctQW7d/fOpg==}
+  eslint-config-next@16.6.0-canary.30:
+    resolution: {integrity: sha512-2rRJMji4sZro2wYwYoe2t88LD6xLsQtChScXrgq/PwFtLTIOcM1BZs7LflAjTdyjujjzrXsh6evzZDNce1Lnuw==}
     peerDependencies:
       eslint: '>=9.0.0'
       typescript: '>=4.8.4 <6.1.0'
@@ -4583,8 +4583,8 @@ packages:
     resolution: {integrity: sha512-x/+Cz4YrimQxQccJf5mKEbIa1NzeCRNI5Ecl/ekmlYaampdNLPalVyIcCZNNH3MvmqBugV5TMYZXv0ljslUlaw==}
     engines: {node: '>= 0.4'}
 
-  sass@2.2.0:
-    resolution: {integrity: sha512-+siJGE7GCLFbsU2n1E0QsqE0qwCqDRFTkCV12yfjTvHGT5i/n5GRYQia+IdbSQgKmAi6kxiZbd9ePPKqPA2RkA==}
+  sass@2.3.0:
+    resolution: {integrity: sha512-IGnEzj6u5vQjN/ns19Dafwesz8MuO3t4wXB4GkGKSP033LvGbO6k4ttG+0NUZnLsQCsvd6/S4+1pWL8sZguTtA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -5871,7 +5871,7 @@ snapshots:
 
   '@next/env@16.5.3': {}
 
-  '@next/eslint-plugin-next@16.6.0-canary.27(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
+  '@next/eslint-plugin-next@16.6.0-canary.30(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))':
     dependencies:
       '@eslint-community/eslint-utils': 4.9.1(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       fast-glob: 3.3.1
@@ -6677,11 +6677,11 @@ snapshots:
       '@use-gesture/core': 10.3.1
       react: 19.3.1
 
-  '@vercel/examples-ui@1.0.5(next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@vercel/examples-ui@1.0.5(next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@swc/helpers': 0.4.37
       clsx: 1.2.1
-      next: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0)
+      next: 16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       sugar-high: 0.4.7
@@ -7349,9 +7349,9 @@ snapshots:
 
   escape-string-regexp@4.0.0: {}
 
-  eslint-config-next@16.6.0-canary.27(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2):
+  eslint-config-next@16.6.0-canary.30(@typescript-eslint/parser@8.65.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@7.1.2):
     dependencies:
-      '@next/eslint-plugin-next': 16.6.0-canary.27(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
+      '@next/eslint-plugin-next': 16.6.0-canary.30(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))
       eslint: 10.17.0(jiti@2.7.0)(supports-color@8.1.1)
       eslint-import-resolver-node: 0.3.10(supports-color@8.1.1)
       eslint-import-resolver-typescript: 3.10.1(eslint-plugin-import@2.32.0)(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)
@@ -8184,7 +8184,7 @@ snapshots:
 
   neo-async@2.6.2: {}
 
-  next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.2.0):
+  next@16.5.3(@babel/core@7.29.7(supports-color@8.1.1))(@types/node@26.6.12)(babel-plugin-macros@3.1.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(sass@2.3.0):
     dependencies:
       '@next/env': 16.5.3
       '@next/safe-image-optimization': 0.0.5
@@ -8204,7 +8204,7 @@ snapshots:
       '@next/swc-linux-x64-musl': 16.5.3
       '@next/swc-win32-arm64-msvc': 16.5.3
       '@next/swc-win32-x64-msvc': 16.5.3
-      sass: 2.2.0
+      sass: 2.3.0
       sharp: 0.35.6(@types/node@26.6.12)
     transitivePeerDependencies:
       - '@babel/core'
@@ -8606,7 +8606,7 @@ snapshots:
       es-errors: 1.3.0
       is-regex: 1.2.1
 
-  sass@2.2.0:
+  sass@2.3.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
